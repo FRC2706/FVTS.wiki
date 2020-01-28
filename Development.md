@@ -2,9 +2,9 @@
 
 In order to make changes to this source code there are a few things that must be done to setup your IDE for vision development.
 
-Step #1: Build MergeVision according to the instructions in the MergeVision wiki
+Step #1: Build FVTS according to the [build instructions](https://github.com/FRC2706/FVTS/wiki/Building)
 
-Step #2: Add `build/libs/MergeVision-lib.jar` to the build path of your IDE and set its native library location to `output/`
+Step #2: Add `build/libs/FVTS-lib.jar` to the build path of your IDE and set its native library location to `output/`
 
 Step #3: Add `src/main/java` and `src/test/java` as source folders in your IDE
 
