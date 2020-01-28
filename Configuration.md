@@ -55,7 +55,7 @@ This section is for global configuration variables
 
 The parameters in `config` are as follows
 
-- `allowOverride` Which enables/disables the NetworkTables vision profile override
+- `allowOverride` Which enables/disables the NetworkTables vision profile override which is explained [here](https://github.com/FRC2706/MergeVision/wiki/NetworkTables-Override)
 
 ### Enabled section
 
