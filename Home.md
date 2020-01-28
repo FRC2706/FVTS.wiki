@@ -1,1 +1,1 @@
-Welcome to the Vision2019 wiki!
+Welcome to the MergeVision wiki!
