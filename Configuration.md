@@ -2,11 +2,11 @@
 
 ## Configuration file explanation
 
-`visionParams.properties` is the primary config file that is used by MergeVision, it contains information about all of the vision profiles that are needed to detect objects.
+`visionParams.properties` is the primary config file that is used by FVTS, it contains information about all of the vision profiles that are needed to detect objects.
 
 ## Graphical configuration
 
-MergeVision has an integrated graphical configuration editor that can be accessed by running the program in development mode, see [Development](https://github.com/FRC2706/MergeVision/wiki/Development) for information on how to do this.
+FVTS has an integrated graphical configuration editor that can be accessed by running the program in development mode, see [Development](https://github.com/FRC2706/FVTS/wiki/Development) for information on how to do this.
 
 ## Manual configuration
 
@@ -26,11 +26,11 @@ The configuration has a wide variety of parameters that it takes, this file is i
 - `distToCentreImportance` The importance between 0 and 1 that the preferred target is closest to the centre instead of the largest target (adjust this to be closer to 1 if your robot cannot turn well, but if it can turn easily then closer to 0 is good)
 - `imgDumpPath` The path to save vision images to (should be on removable media that is mounted on a pi because the sd card has limited writes)
 - `imgDumpTime` The number of seconds between saving vision images (note that this can contain decimals up to double precision)
-- `slope` The slope used to calculate the distance from vision objects (MergeVision takes the height of the object and treats it like a point on a line to find the distance)
+- `slope` The slope used to calculate the distance from vision objects (FVTS takes the height of the object and treats it like a point on a line to find the distance)
 - `yIntercept` The y intercept used to calculate the distance from vision objects
-- `resolution` The resolution to scale images to before MergeVision processes them (smaller makes it much faster, note that around 160x120 or 80x60 is recommended for raspberry pis)
+- `resolution` The resolution to scale images to before FVTS processes them (smaller makes it much faster, note that around 160x120 or 80x60 is recommended for raspberry pis)
 - `imageFile` The file to load a static image from (for debugging stuff)
-- `group` 1 or 0 which represents if MergeVision should try to group objects based on angles (1=yes 0=no)
+- `group` 1 or 0 which represents if FVTS should try to group objects based on angles (1=yes 0=no)
 - `groupAngle` The angle that the objects are at (1 object at this angle and the other 1 at negative this angle)
 - `minArea` The minimum percentage of the image (in decimal) that any object needs to be in order to be recognized
 
@@ -55,7 +55,7 @@ This section is for global configuration variables
 
 The parameters in `config` are as follows
 
-- `allowOverride` Which enables/disables the NetworkTables vision profile override which is explained [here](https://github.com/FRC2706/MergeVision/wiki/NetworkTables-Override)
+- `allowOverride` Which enables/disables the NetworkTables vision profile override which is explained [here](https://github.com/FRC2706/FVTS/wiki/NetworkTables-Override)
 
 ### Enabled section
 
