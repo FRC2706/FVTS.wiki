@@ -1,11 +1,16 @@
 # Configuring `visionParams.properties`
+
+## Configuration file explanation
+
+`visionParams.properties` is the primary config file that is used by MergeVision, it contains information about all of the vision profiles that are needed to detect objects.
+
 ## Graphical configuration
 
 MergeVision has an integrated graphical configuration editor that can be accessed by running the program in development mode, see [Development](https://github.com/FRC2706/MergeVision/wiki/Development) for information on how to do this.
 
 ## Manual configuration
 
-The configuration has a wide variety of parameters that it takes, this file is in a non standard format that is `name:` which defines a profile, then every line after that starts with 2 spaces will be considered part of that profile until another one is defined.
+The configuration has a wide variety of parameters that it takes, this file is in a non standard format that is `name:` which defines a profile, then every line after that starts with 2 spaces will be considered part of that profile until another one is defined, inside each profile variables are in the format of `name=data`.
 
 ### Parameters
 
@@ -28,3 +33,34 @@ The configuration has a wide variety of parameters that it takes, this file is i
 - `group` 1 or 0 which represents if MergeVision should try to group objects based on angles (1=yes 0=no)
 - `groupAngle` The angle that the objects are at (1 object at this angle and the other 1 at negative this angle)
 - `minArea` The minimum percentage of the image (in decimal) that any object needs to be in order to be recognized
+
+# Configuring `master.cf`
+
+## Configuration file explanation
+
+`master.cf` is the master configuration file that controls global settings as well as which profiles are enabled
+
+## Configuration
+
+`master.cf` is in the same format as `visionParams.properties`, except instead of profile names it uses configuration section names
+
+The sections in the `master.cf` file are as follows
+
+- `config`
+- `enabled`
+
+### Config section
+
+This section is for global configuration variables
+
+The parameters in `config` are as follows
+
+- `allowOverride` Which enables/disables the NetworkTables vision profile override
+
+### Enabled section
+
+This section is for enabling/disabling vision profiles
+
+In order to enable/disable profiles add an entry to the `enabled` section in the format `profile:enabled (true/false)`
+
+Note: Any profiles not listed in master.cf are enabled
