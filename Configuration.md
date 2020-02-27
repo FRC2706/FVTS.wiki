@@ -106,6 +106,6 @@ The parameters in `config` are as follows
 
 This section is for enabling/disabling vision profiles
 
-In order to enable/disable profiles add an entry to the `enabled` section in the format `profile:enabled (true/false)`
+In order to enable/disable profiles add an entry to the `enabled` section in the format `profile=enabled (true/false)`
 
 Note: Any profiles not listed in master.cf are enabled by default
