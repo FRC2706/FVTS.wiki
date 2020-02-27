@@ -7,7 +7,6 @@ There are currently 4 commands that you can send to the logging server which are
 - `?help` Prints the help menu
 - `?reload` Reloads the vision parameters and all of the NetworkTables stuff
 - `?shutdown` Forcibly shuts down the vision process
-- `?restart` Forcibly restarts the vision process
 - `?logs` Views the vision logs
 
 # Local debugging (development)
